@@ -7,7 +7,7 @@
 <a href="https://github.com/definitelynot-tanmay/Ikilem"><img src="assets/ikilem.svg" alt="Ikilem" width="40%"></a>
 </p>
 
-<a href="https://github.com/ashvyagni/Krypton"><img src="assets/krypton.svg" alt="Krypton" width="100%"></a>
+<picture><img src="assets/krypton.svg" alt="Krypton" width="100%"></picture>
 
 <p align="right"><a href="https://drydock-six.vercel.app">Try Drydock</a> &nbsp;·&nbsp; <a href="https://definitelynot-tanmay.github.io/Chronotune/">Open Chronotune</a> &nbsp;·&nbsp; <a href="https://definitelynot-tanmay.github.io/Ikilem/">Try Ikilem</a></p>
 
