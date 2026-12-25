@@ -1,15 +1,15 @@
 <img src="assets/hero.svg" alt="Tanmay Rai. I build things you can open and try." width="100%">
 
-<a href="https://github.com/TanmayRai001/Drydock"><img src="assets/drydock.svg" alt="Drydock, a security scanner" width="100%"></a>
+<a href="https://github.com/definitelynot-tanmay/Drydock"><img src="assets/drydock.svg" alt="Drydock, a security scanner" width="100%"></a>
 
 <p align="center">
-<a href="https://github.com/TanmayRai001/Chronotune"><img src="assets/chronotune.svg" alt="Chronotune" width="59%"></a>
-<a href="https://github.com/TanmayRai001/Ikilem"><img src="assets/ikilem.svg" alt="Ikilem" width="40%"></a>
+<a href="https://github.com/definitelynot-tanmay/Chronotune"><img src="assets/chronotune.svg" alt="Chronotune" width="59%"></a>
+<a href="https://github.com/definitelynot-tanmay/Ikilem"><img src="assets/ikilem.svg" alt="Ikilem" width="40%"></a>
 </p>
 
 <a href="https://github.com/ashvyagni/Krypton"><img src="assets/krypton.svg" alt="Krypton" width="100%"></a>
 
-<p align="right"><a href="https://drydock-six.vercel.app">Try Drydock</a> &nbsp;·&nbsp; <a href="https://tanmayrai001.github.io/Chronotune/">Open Chronotune</a> &nbsp;·&nbsp; <a href="https://tanmayrai001.github.io/Ikilem/">Try Ikilem</a></p>
+<p align="right"><a href="https://drydock-six.vercel.app">Try Drydock</a> &nbsp;·&nbsp; <a href="https://definitelynot-tanmay.github.io/Chronotune/">Open Chronotune</a> &nbsp;·&nbsp; <a href="https://definitelynot-tanmay.github.io/Ikilem/">Try Ikilem</a></p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=ts" alt="" width="6%"> <img src="assets/stack-ts.svg" alt="TypeScript: Drydock · Ikilem" width="88%"><br>
