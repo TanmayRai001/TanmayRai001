@@ -1,24 +1,14 @@
-<h1 align="center">Hey, I'm Tanmay 👋</h1>
-<p align="center"><b>I build security tools, simulations and interactive maps.</b></p>
+<img src="assets/hero.svg" alt="Tanmay Rai. I build things you can open and try." width="100%">
+
+<a href="https://github.com/TanmayRai001/Drydock"><img src="assets/drydock.svg" alt="Drydock, a security scanner" width="100%"></a>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,threejs,vite,pytorch" alt="TypeScript, JavaScript, Python, React, Next.js, Three.js, Vite, PyTorch" />
+<a href="https://github.com/TanmayRai001/Chronotune"><img src="assets/chronotune.svg" alt="Chronotune" width="59%"></a>
+<a href="https://github.com/TanmayRai001/Ikilem"><img src="assets/ikilem.svg" alt="Ikilem" width="40%"></a>
 </p>
 
-## 🚀 Featured projects
+<a href="https://github.com/ashvyagni/Krypton"><img src="assets/krypton.svg" alt="Krypton" width="100%"></a>
 
-### 🛡️ [Drydock](https://github.com/TanmayRai001/Drydock)
-A security scanner for JavaScript and TypeScript. Finds leaked keys and injection bugs, explains them in plain English, and re-scans its own patches.  
-**[Try it live →](https://drydock-six.vercel.app)**
+<p align="right"><a href="https://drydock-six.vercel.app">Try Drydock</a> &nbsp;·&nbsp; <a href="https://tanmayrai001.github.io/Chronotune/">Open Chronotune</a></p>
 
-### 🌍 [Chronotune](https://github.com/TanmayRai001/Chronotune)
-Spin a 3D globe, pick a decade, and hear what the world was listening to.  
-**[Open the atlas →](https://tanmayrai001.github.io/Chronotune/)**
-
-### 🌱 [Ikilem](https://github.com/TanmayRai001/Ikilem)
-A seed-driven life simulator: one character, two parallel lives, from birth to 80.
-
-<a href="https://github.com/TanmayRai001/Ikilem"><img src="https://raw.githubusercontent.com/TanmayRai001/Ikilem/main/docs/screenshots/simulation.jpg" alt="Ikilem timeline" width="100%"></a>
-
-## 🤝 Also contributing to
-[**Krypton**](https://github.com/ashvyagni/Krypton)
+<img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,threejs,vite,pytorch" alt="TypeScript, JavaScript, Python, React, Next.js, Three.js, Vite, PyTorch" height="36">
