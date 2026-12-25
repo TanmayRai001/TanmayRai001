@@ -11,4 +11,13 @@
 
 <p align="right"><a href="https://drydock-six.vercel.app">Try Drydock</a> &nbsp;·&nbsp; <a href="https://tanmayrai001.github.io/Chronotune/">Open Chronotune</a> &nbsp;·&nbsp; <a href="https://tanmayrai001.github.io/Ikilem/">Try Ikilem</a></p>
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,threejs,vite,pytorch" alt="TypeScript, JavaScript, Python, React, Next.js, Three.js, Vite, PyTorch" height="36">
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts" alt="" width="6%"> <img src="assets/stack-ts.svg" alt="TypeScript: Drydock · Ikilem" width="88%"><br>
+<img src="https://skillicons.dev/icons?i=js" alt="" width="6%"> <img src="assets/stack-js.svg" alt="JavaScript: Chronotune" width="88%"><br>
+<img src="https://skillicons.dev/icons?i=py" alt="" width="6%"> <img src="assets/stack-py.svg" alt="Python: Satellite change detection" width="88%"><br>
+<img src="https://skillicons.dev/icons?i=react" alt="" width="6%"> <img src="assets/stack-react.svg" alt="React: Drydock · Ikilem" width="88%"><br>
+<img src="https://skillicons.dev/icons?i=nextjs" alt="" width="6%"> <img src="assets/stack-nextjs.svg" alt="Next.js: Drydock" width="88%"><br>
+<img src="https://skillicons.dev/icons?i=threejs" alt="" width="6%"> <img src="assets/stack-threejs.svg" alt="Three.js: Chronotune · Ikilem" width="88%"><br>
+<img src="https://skillicons.dev/icons?i=vite" alt="" width="6%"> <img src="assets/stack-vite.svg" alt="Vite: Ikilem" width="88%"><br>
+<img src="https://skillicons.dev/icons?i=pytorch" alt="" width="6%"> <img src="assets/stack-pytorch.svg" alt="PyTorch: Satellite change detection" width="88%"><br>
+</p>
